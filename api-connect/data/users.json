@@ -1,0 +1,20 @@
+{
+  "nextId": 4,
+  "users": [
+    {
+      "id": 1,
+      "name": "Maria Silva",
+      "email": "maria.silva@apiconnect.dev"
+    },
+    {
+      "id": 2,
+      "name": "João Pereira",
+      "email": "joao.pereira@apiconnect.dev"
+    },
+    {
+      "id": 3,
+      "name": "Ana Costa",
+      "email": "ana.costa@apiconnect.dev"
+    }
+  ]
+}
